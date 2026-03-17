@@ -1,0 +1,41 @@
+
+knife4j:
+  enable: true
+  openapi:
+    title: ????
+    description: "??????"
+    email: ""
+    concat: admin
+    url: https://docs.xiaominfo.com
+    version: v4.0
+    license: Apache 2.0
+    license-url: https://stackoverflow.com/
+    terms-of-service-url: https://stackoverflow.com/
+    group:
+      test1:
+        group-name: ????
+        api-rule: package
+        api-rule-resources:
+          - com.webdev.newtech.controller
+server:
+  port: 8080
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver  # MySQL驱动（5.7需用cj版本）
+    url: jdbc:mysql://127.0.0.1:3306/web-dev?useSSL=false&serverTimezone=GMT%2B8&characterEncoding=utf8
+    username: root  # MySQL用户名
+    password: root  # MySQL密码
+
+# MyBatis-Plus配置
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml  # Mapper.xml文件路径
+  type-aliases-package: com.webdev.newtech.domain  # 实体类别名包路径
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl  # 打印SQL日志（开发环境用）
+    map-underscore-to-camel-case: true  # 下划线转驼峰命名
+  global-config:
+    db-config:
+      id-type: AUTO  # 主键自增策略（MySQL自增）
+
+

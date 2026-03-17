@@ -1,0 +1,83 @@
+客户表 customer
+custId             varchar 20 主键 
+userName     varchar 20  
+tel    		varchar 13 
+email    		varchar 20  
+time    		varchar 8  
+password     	varchar 20  
+name   		varchar 10  
+IDcard		varchar 20  
+address		varchar 20 
+
+订单表 order
+orderId            	varchar 10 主键 
+customer.custld 外键
+orderTime     	varchar 20  
+orderOutTime 	varchar 13 
+orderSta  		varchar 20  
+orderDeposit    	varchar 8  
+
+房间表 room
+roomId           varchar 5 主键 
+type.typeId  外键
+yuding.YId  外键
+roomNum     	varchar 4
+roomType 	varchar 10 
+roomFloor  	varchar 3  
+roomSta   	varchar 3  
+roomRemark varchar 20 
+
+房型表 type
+typeId           	 varchar 10 主键 
+typeName      varchar 10
+typePrice 	 varchar 10 
+typePeople  	 varchar 10  
+typeNum   	  varchar 8 
+typeAblenum varchar 8 
+typeDisnum    varchar 8 
+typeSta           varchar 10
+typeRemark   varchar 10 
+
+楼层表 floor
+Fid           	 varchar 10 主键 
+Fname      	 varchar 10
+Fremark		 varchar 10 
+
+入住表 res
+ResId           	 varchar 5 主键 
+customer.custld   外键
+yuding.YId  		外键
+room.roomId  	外键
+ResNum   	  varchar 10 
+ResUsername varchar 20 
+ResIdcard 	  varchar 20  
+ResTel   	  	  varchar 13 
+ResPretime	  varchar 10 
+ResOuttime    varchar  10
+ResSta         	  varchar  10
+
+退房表 quit
+quitId           	  varchar 3 主键 
+res.ResId		外键
+room.roomId  	外键
+quitTime  	  varchar 8
+quitCost 	  varchar 5 
+quitWay 	  varchar 8  
+quitMoney   	  varchar 5 
+quitRemark	  varchar 20 
+
+员工表 employee
+EmpId           	  varchar 3 主键 
+EmpName   	  varchar 5
+EmpPosition	  varchar 5 
+Emptel  	 	  varchar 13  
+EmpTime    	  varchar 8 
+EmpSalary 	  varchar 6 
+
+评价表 comment
+commentId           	  varchar 3 主键 
+customer.custld   外键
+room.roomId  	外键
+commentUsername    	  varchar 20
+commentTime 	  	  varchar 8 
+commentContent	  varchar 50  

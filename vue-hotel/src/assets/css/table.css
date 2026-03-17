@@ -1,0 +1,64 @@
+    .table-header {
+      background-color: #fff;
+      padding: 10px 0;
+      margin-bottom: 10px;
+    }
+
+    .table-header button {
+      background-color: #2f5496;
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-right: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #fff;
+    }
+
+    th,
+    td {
+      border: 1px solid #eee;
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f5f7fa;
+      font-weight: 600;
+    }
+
+    .operate-btn {
+      background-color: #2f5496;
+      color: #fff;
+      border: none;
+      padding: 4px 8px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-right: 5px;
+    }
+
+    .pagination {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .pagination a {
+      display: inline-block;
+      padding: 6px 12px;
+      margin: 0 2px;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      text-decoration: none;
+      color: #666;
+    }
+
+    .pagination a.active {
+      background-color: #2f5496;
+      color: #fff;
+      border-color: #2f5496;
+    }
